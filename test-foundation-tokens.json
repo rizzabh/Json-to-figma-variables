@@ -1,0 +1,19 @@
+{
+  "multiValueInputTokens": {
+    "input": {
+      "gap": "foundationTokens.unit[8]",
+      "borderRadius": "foundationTokens.unit[10]",
+      "padding": "foundationTokens.unit[12]",
+      "margin": "foundationTokens.unit[16]"
+    },
+    "button": {
+      "height": "foundationTokens.unit[40]",
+      "width": "foundationTokens.unit[120]"
+    }
+  },
+  "regularValues": {
+    "color": "#FF0000",
+    "fontSize": "16px",
+    "opacity": 0.8
+  }
+}

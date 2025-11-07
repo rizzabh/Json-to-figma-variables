@@ -1,0 +1,20 @@
+{
+  "colorTokens": {
+    "background": "foundationTokens.colors.gray[0]",
+    "primaryButton": "foundationTokens.colors.primary[500]",
+    "errorText": "foundationTokens.colors.red[600]",
+    "successBg": "foundationTokens.colors.green[100]",
+    "warningBorder": "foundationTokens.colors.orange[400]"
+  },
+  "mixedTokens": {
+    "spacing": "foundationTokens.unit[16]",
+    "textColor": "foundationTokens.colors.gray[900]",
+    "borderRadius": "foundationTokens.unit[8]",
+    "accentColor": "foundationTokens.colors.purple[500]"
+  },
+  "regularValues": {
+    "directColor": "#FF5733",
+    "fontSize": "14px",
+    "opacity": 0.75
+  }
+}

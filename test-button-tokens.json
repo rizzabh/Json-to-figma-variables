@@ -1,0 +1,512 @@
+{
+  "gap": "foundationTokens.unit[6]",
+  "backgroundColor": {
+    "primary": {
+      "default": {
+        "default": "linear-gradient(180deg, foundationTokens.colors.primary[600] -5%, foundationTokens.colors.primary[500] 107.5%)",
+        "hover": "foundationTokens.colors.primary[500]",
+        "active": "linear-gradient(180deg, foundationTokens.colors.primary[600] -5%, foundationTokens.colors.primary[500] 107.5%)",
+        "disabled": "foundationTokens.colors.primary[300]"
+      },
+      "iconOnly": {
+        "default": "linear-gradient(180deg, foundationTokens.colors.primary[600] -5%, foundationTokens.colors.primary[500] 107.5%)",
+        "hover": "foundationTokens.colors.primary[500]",
+        "active": "linear-gradient(180deg, foundationTokens.colors.primary[600] -5%, foundationTokens.colors.primary[500] 107.5%)",
+        "disabled": "foundationTokens.colors.primary[300]"
+      },
+      "inline": {
+        "default": "none",
+        "hover": "none",
+        "active": "none",
+        "disabled": "none"
+      }
+    },
+    "secondary": {
+      "default": {
+        "default": "foundationTokens.colors.gray[0]",
+        "hover": "foundationTokens.colors.gray[50]",
+        "active": "foundationTokens.colors.gray[0]",
+        "disabled": "foundationTokens.colors.gray[150]"
+      },
+      "iconOnly": {
+        "default": "foundationTokens.colors.gray[0]",
+        "hover": "foundationTokens.colors.gray[50]",
+        "active": "foundationTokens.colors.gray[0]",
+        "disabled": "foundationTokens.colors.gray[150]"
+      },
+      "inline": {
+        "default": "none",
+        "hover": "none",
+        "active": "none",
+        "disabled": "none"
+      }
+    },
+    "danger": {
+      "default": {
+        "default": "linear-gradient(180deg, foundationTokens.colors.red[600] 0%, foundationTokens.colors.red[500] 93.75%)",
+        "hover": "foundationTokens.colors.red[500]",
+        "active": "foundationTokens.colors.red[500]",
+        "disabled": "foundationTokens.colors.red[300]"
+      },
+      "iconOnly": {
+        "default": "linear-gradient(180deg, foundationTokens.colors.red[600] 0%, foundationTokens.colors.red[500] 93.75%)",
+        "hover": "foundationTokens.colors.red[500]",
+        "active": "foundationTokens.colors.red[500]",
+        "disabled": "foundationTokens.colors.red[300]"
+      },
+      "inline": {
+        "default": "none",
+        "hover": "none",
+        "active": "none",
+        "disabled": "none"
+      }
+    },
+    "success": {
+      "default": {
+        "default": "linear-gradient(180deg, foundationTokens.colors.green[600] 0%, foundationTokens.colors.green[500] 100%)",
+        "hover": "foundationTokens.colors.green[500]",
+        "active": "foundationTokens.colors.green[600]",
+        "disabled": "foundationTokens.colors.green[300]"
+      },
+      "iconOnly": {
+        "default": "linear-gradient(180deg, foundationTokens.colors.green[600] 0%, foundationTokens.colors.green[500] 100%)",
+        "hover": "foundationTokens.colors.green[500]",
+        "active": "foundationTokens.colors.green[600]",
+        "disabled": "foundationTokens.colors.green[300]"
+      },
+      "inline": {
+        "default": "none",
+        "hover": "none",
+        "active": "none",
+        "disabled": "none"
+      }
+    }
+  },
+  "color": {
+    "primary": {
+      "default": {
+        "default": "foundationTokens.colors.gray[0]",
+        "hover": "foundationTokens.colors.gray[0]",
+        "active": "foundationTokens.colors.gray[0]",
+        "disabled": "foundationTokens.colors.gray[0]"
+      },
+      "iconOnly": {
+        "default": "foundationTokens.colors.gray[0]",
+        "hover": "foundationTokens.colors.gray[0]",
+        "active": "foundationTokens.colors.gray[0]",
+        "disabled": "foundationTokens.colors.gray[0]"
+      },
+      "inline": {
+        "default": "foundationTokens.colors.primary[600]",
+        "hover": "foundationTokens.colors.primary[600]",
+        "active": "foundationTokens.colors.gray[0]",
+        "disabled": "foundationTokens.colors.primary[300]"
+      }
+    },
+    "secondary": {
+      "default": {
+        "default": "foundationTokens.colors.gray[600]",
+        "hover": "foundationTokens.colors.gray[600]",
+        "active": "foundationTokens.colors.gray[600]",
+        "disabled": "foundationTokens.colors.gray[300]"
+      },
+      "iconOnly": {
+        "default": "foundationTokens.colors.gray[600]",
+        "hover": "foundationTokens.colors.gray[600]",
+        "active": "foundationTokens.colors.gray[600]",
+        "disabled": "foundationTokens.colors.gray[400]"
+      },
+      "inline": {
+        "default": "foundationTokens.colors.gray[600]",
+        "hover": "foundationTokens.colors.gray[600]",
+        "active": "foundationTokens.colors.gray[600]",
+        "disabled": "foundationTokens.colors.gray[400]"
+      }
+    },
+    "danger": {
+      "default": {
+        "default": "foundationTokens.colors.gray[0]",
+        "hover": "foundationTokens.colors.gray[0]",
+        "active": "foundationTokens.colors.gray[0]",
+        "disabled": "foundationTokens.colors.gray[0]"
+      },
+      "iconOnly": {
+        "default": "foundationTokens.colors.gray[0]",
+        "hover": "foundationTokens.colors.gray[0]",
+        "active": "foundationTokens.colors.gray[0]",
+        "disabled": "foundationTokens.colors.gray[0]"
+      },
+      "inline": {
+        "default": "foundationTokens.colors.red[600]",
+        "hover": "foundationTokens.colors.red[600]",
+        "active": "foundationTokens.colors.red[600]",
+        "disabled": "foundationTokens.colors.red[400]"
+      }
+    },
+    "success": {
+      "default": {
+        "default": "foundationTokens.colors.gray[0]",
+        "hover": "foundationTokens.colors.gray[0]",
+        "active": "foundationTokens.colors.gray[0]",
+        "disabled": "foundationTokens.colors.gray[0]"
+      },
+      "iconOnly": {
+        "default": "foundationTokens.colors.gray[0]",
+        "hover": "foundationTokens.colors.gray[0]",
+        "active": "foundationTokens.colors.gray[0]",
+        "disabled": "foundationTokens.colors.gray[0]"
+      },
+      "inline": {
+        "default": "foundationTokens.colors.green[600]",
+        "hover": "foundationTokens.colors.green[600]",
+        "active": "foundationTokens.colors.green[600]",
+        "disabled": "foundationTokens.colors.green[400]"
+      }
+    }
+  },
+  "borderRadius": {
+    "primary": {
+      "default": {
+        "default": "foundationTokens.border.radius[10]",
+        "hover": "foundationTokens.border.radius[10]",
+        "active": "foundationTokens.border.radius[10]",
+        "disabled": "foundationTokens.border.radius[10]"
+      },
+      "iconOnly": {
+        "default": "foundationTokens.border.radius[10]",
+        "hover": "foundationTokens.border.radius[10]",
+        "active": "foundationTokens.border.radius[10]",
+        "disabled": "foundationTokens.border.radius[10]"
+      },
+      "inline": {
+        "default": "foundationTokens.border.radius[6]",
+        "hover": "foundationTokens.border.radius[6]",
+        "active": "foundationTokens.border.radius[6]",
+        "disabled": "foundationTokens.border.radius[6]"
+      }
+    },
+    "secondary": {
+      "default": {
+        "default": "foundationTokens.border.radius[10]",
+        "hover": "foundationTokens.border.radius[10]",
+        "active": "foundationTokens.border.radius[10]",
+        "disabled": "foundationTokens.border.radius[10]"
+      },
+      "iconOnly": {
+        "default": "foundationTokens.border.radius[10]",
+        "hover": "foundationTokens.border.radius[10]",
+        "active": "foundationTokens.border.radius[10]",
+        "disabled": "foundationTokens.border.radius[10]"
+      },
+      "inline": {
+        "default": "foundationTokens.border.radius[6]",
+        "hover": "foundationTokens.border.radius[6]",
+        "active": "foundationTokens.border.radius[6]",
+        "disabled": "foundationTokens.border.radius[6]"
+      }
+    },
+    "danger": {
+      "default": {
+        "default": "foundationTokens.border.radius[10]",
+        "hover": "foundationTokens.border.radius[10]",
+        "active": "foundationTokens.border.radius[10]",
+        "disabled": "foundationTokens.border.radius[10]"
+      },
+      "iconOnly": {
+        "default": "foundationTokens.border.radius[10]",
+        "hover": "foundationTokens.border.radius[10]",
+        "active": "foundationTokens.border.radius[10]",
+        "disabled": "foundationTokens.border.radius[10]"
+      },
+      "inline": {
+        "default": "foundationTokens.border.radius[6]",
+        "hover": "foundationTokens.border.radius[6]",
+        "active": "foundationTokens.border.radius[6]",
+        "disabled": "foundationTokens.border.radius[6]"
+      }
+    },
+    "success": {
+      "default": {
+        "default": "foundationTokens.border.radius[10]",
+        "hover": "foundationTokens.border.radius[10]",
+        "active": "foundationTokens.border.radius[10]",
+        "disabled": "foundationTokens.border.radius[10]"
+      },
+      "iconOnly": {
+        "default": "foundationTokens.border.radius[10]",
+        "hover": "foundationTokens.border.radius[10]",
+        "active": "foundationTokens.border.radius[10]",
+        "disabled": "foundationTokens.border.radius[10]"
+      },
+      "inline": {
+        "default": "foundationTokens.border.radius[6]",
+        "hover": "foundationTokens.border.radius[6]",
+        "active": "foundationTokens.border.radius[6]",
+        "disabled": "foundationTokens.border.radius[6]"
+      }
+    }
+  },
+  "padding": {
+    "sm": {
+      "default": "6px 16px",
+      "iconOnly": "9px 9px",
+      "inline": "foundationTokens.unit[0] foundationTokens.unit[0]"
+    },
+    "md": {
+      "default": "8px 16px",
+      "iconOnly": "10px 10px",
+      "inline": "foundationTokens.unit[0] foundationTokens.unit[0]"
+    },
+    "lg": {
+      "default": "10px 16px",
+      "iconOnly": "12px 12px",
+      "inline": "foundationTokens.unit[0] foundationTokens.unit[0]"
+    }
+  },
+  "border": {
+    "primary": {
+      "default": {
+        "default": "1.5px solid foundationTokens.colors.primary[600]",
+        "hover": "1.5px solid foundationTokens.colors.primary[500]",
+        "active": "1.5px solid foundationTokens.colors.primary[600]",
+        "disabled": "1.5px solid foundationTokens.colors.primary[300]"
+      },
+      "iconOnly": {
+        "default": "1.5px solid foundationTokens.colors.primary[600]",
+        "hover": "1.5px solid foundationTokens.colors.primary[500]",
+        "active": "1.5px solid foundationTokens.colors.primary[600]",
+        "disabled": "1.5px solid foundationTokens.colors.primary[300]"
+      },
+      "inline": {
+        "default": "none",
+        "hover": "none",
+        "active": "none",
+        "disabled": "none"
+      }
+    },
+    "secondary": {
+      "default": {
+        "default": "1px solid foundationTokens.colors.gray[200]",
+        "hover": "1px solid foundationTokens.colors.gray[150]",
+        "active": "1px solid foundationTokens.colors.gray[200]",
+        "disabled": "1px solid foundationTokens.colors.gray[150]"
+      },
+      "iconOnly": {
+        "default": "1px solid foundationTokens.colors.gray[200]",
+        "hover": "1px solid foundationTokens.colors.gray[150]",
+        "active": "1px solid foundationTokens.colors.gray[200]",
+        "disabled": "1px solid foundationTokens.colors.gray[150]"
+      },
+      "inline": {
+        "default": "none",
+        "hover": "none",
+        "active": "none",
+        "disabled": "none"
+      }
+    },
+    "danger": {
+      "default": {
+        "default": "1.5px solid foundationTokens.colors.red[600]",
+        "hover": "1.5px solid foundationTokens.colors.red[500]",
+        "active": "1.5px solid foundationTokens.colors.red[500]",
+        "disabled": "1.5px solid foundationTokens.colors.red[300]"
+      },
+      "iconOnly": {
+        "default": "1.5px solid foundationTokens.colors.red[600]",
+        "hover": "1.5px solid foundationTokens.colors.red[500]",
+        "active": "1.5px solid foundationTokens.colors.red[500]",
+        "disabled": "1.5px solid foundationTokens.colors.red[300]"
+      },
+      "inline": {
+        "default": "none",
+        "hover": "none",
+        "active": "none",
+        "disabled": "none"
+      }
+    },
+    "success": {
+      "default": {
+        "default": "1.5px solid foundationTokens.colors.green[600]",
+        "hover": "1.5px solid foundationTokens.colors.green[500]",
+        "active": "1.5px solid foundationTokens.colors.green[600]",
+        "disabled": "1.5px solid foundationTokens.colors.green[300]"
+      },
+      "iconOnly": {
+        "default": "1.5px solid foundationTokens.colors.green[600]",
+        "hover": "1.5px solid foundationTokens.colors.green[500]",
+        "active": "1.5px solid foundationTokens.colors.green[600]",
+        "disabled": "1.5px solid foundationTokens.colors.green[300]"
+      },
+      "inline": {
+        "default": "none",
+        "hover": "none",
+        "active": "none",
+        "disabled": "none"
+      }
+    }
+  },
+  "shadow": {
+    "primary": {
+      "default": {
+        "default": "0px 4px 4px 0px rgba(0, 0, 0, 0.15) inset",
+        "hover": "0px 4px 4px 0px rgba(0, 0, 0, 0.15) inset",
+        "active": "0px 4px 4px 0px rgba(0, 0, 0, 0.15) inset",
+        "disabled": "0px 4px 4px 0px rgba(0, 0, 0, 0.15) inset"
+      },
+      "iconOnly": {
+        "default": "0px 4px 4px 0px rgba(0, 0, 0, 0.15) inset",
+        "hover": "0px 4px 4px 0px rgba(0, 0, 0, 0.15) inset",
+        "active": "0px 4px 4px 0px rgba(0, 0, 0, 0.15) inset",
+        "disabled": "0px 4px 4px 0px rgba(0, 0, 0, 0.15) inset"
+      },
+      "inline": {
+        "default": "none",
+        "hover": "none",
+        "active": "none",
+        "disabled": "none"
+      }
+    },
+    "secondary": {
+      "default": {
+        "default": "0px 4px 4px 0px rgba(0, 0, 0, 0.15) inset",
+        "hover": "0px 4px 4px 0px rgba(0, 0, 0, 0.15) inset",
+        "active": "0px 4px 4px 0px rgba(0, 0, 0, 0.10) inset",
+        "disabled": "0px 4px 4px 0px rgba(0, 0, 0, 0.15) inset"
+      },
+      "iconOnly": {
+        "default": "0px 4px 4px 0px rgba(0, 0, 0, 0.15) inset",
+        "hover": "0px 4px 4px 0px rgba(0, 0, 0, 0.15) inset",
+        "active": "0px 4px 4px 0px rgba(0, 0, 0, 0.15) inset",
+        "disabled": "0px 4px 4px 0px rgba(0, 0, 0, 0.15) inset"
+      },
+      "inline": {
+        "default": "none",
+        "hover": "none",
+        "active": "none",
+        "disabled": "none"
+      }
+    },
+    "danger": {
+      "default": {
+        "default": "0px 4px 4px 0px rgba(0, 0, 0, 0.15) inset",
+        "hover": "0px 4px 4px 0px rgba(0, 0, 0, 0.15) inset",
+        "active": "0px 4px 4px 0px rgba(0, 0, 0, 0.15) inset",
+        "disabled": "0px 4px 4px 0px rgba(0, 0, 0, 0.15) inset"
+      },
+      "iconOnly": {
+        "default": "0px 4px 4px 0px rgba(0, 0, 0, 0.15) inset",
+        "hover": "0px 4px 4px 0px rgba(0, 0, 0, 0.15) inset",
+        "active": "0px 4px 4px 0px rgba(0, 0, 0, 0.15) inset",
+        "disabled": "0px 4px 4px 0px rgba(0, 0, 0, 0.15) inset"
+      },
+      "inline": {
+        "default": "none",
+        "hover": "none",
+        "active": "none",
+        "disabled": "none"
+      }
+    },
+    "success": {
+      "default": {
+        "default": "0px 4px 4px 0px rgba(0, 0, 0, 0.15) inset",
+        "hover": "0px 4px 4px 0px rgba(0, 0, 0, 0.15) inset",
+        "active": "0px 4px 4px 0px rgba(0, 0, 0, 0.15) inset",
+        "disabled": "0px 4px 4px 0px rgba(0, 0, 0, 0.15) inset"
+      },
+      "iconOnly": {
+        "default": "0px 4px 4px 0px rgba(0, 0, 0, 0.15) inset",
+        "hover": "0px 4px 4px 0px rgba(0, 0, 0, 0.15) inset",
+        "active": "0px 4px 4px 0px rgba(0, 0, 0, 0.15) inset",
+        "disabled": "0px 4px 4px 0px rgba(0, 0, 0, 0.15) inset"
+      },
+      "inline": {
+        "default": "none",
+        "hover": "none",
+        "active": "none",
+        "disabled": "none"
+      }
+    }
+  },
+  "outline": {
+    "primary": {
+      "default": {
+        "default": "none",
+        "hover": "none",
+        "active": "3px solid foundationTokens.colors.primary[200]",
+        "disabled": "none"
+      },
+      "iconOnly": {
+        "default": "none",
+        "hover": "none",
+        "active": "3px solid foundationTokens.colors.primary[200]",
+        "disabled": "none"
+      },
+      "inline": {
+        "default": "none",
+        "hover": "none",
+        "active": "1px solid foundationTokens.colors.primary[500]",
+        "disabled": "none"
+      }
+    },
+    "secondary": {
+      "default": {
+        "default": "none",
+        "hover": "none",
+        "active": "3px solid foundationTokens.colors.gray[100]",
+        "disabled": "none"
+      },
+      "iconOnly": {
+        "default": "none",
+        "hover": "none",
+        "active": "3px solid foundationTokens.colors.gray[100]",
+        "disabled": "none"
+      },
+      "inline": {
+        "default": "none",
+        "hover": "none",
+        "active": "3px solid foundationTokens.colors.gray[100]",
+        "disabled": "none"
+      }
+    },
+    "danger": {
+      "default": {
+        "default": "none",
+        "hover": "none",
+        "active": "3px solid foundationTokens.colors.red[200]",
+        "disabled": "none"
+      },
+      "iconOnly": {
+        "default": "none",
+        "hover": "none",
+        "active": "3px solid foundationTokens.colors.red[200]",
+        "disabled": "none"
+      },
+      "inline": {
+        "default": "none",
+        "hover": "none",
+        "active": "3px solid foundationTokens.colors.red[200]",
+        "disabled": "none"
+      }
+    },
+    "success": {
+      "default": {
+        "default": "none",
+        "hover": "none",
+        "active": "3px solid foundationTokens.colors.green[200]",
+        "disabled": "none"
+      },
+      "iconOnly": {
+        "default": "none",
+        "hover": "none",
+        "active": "3px solid foundationTokens.colors.green[200]",
+        "disabled": "none"
+      },
+      "inline": {
+        "default": "none",
+        "hover": "none",
+        "active": "3px solid foundationTokens.colors.green[200]",
+        "disabled": "none"
+      }
+    }
+  }
+}

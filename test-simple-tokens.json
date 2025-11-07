@@ -1,0 +1,18 @@
+{
+  "colors": {
+    "gray": "foundationTokens.colors.gray[200]",
+    "noBorder": "foundationTokens.colors.gray[200]"
+  },
+  "spacing": {
+    "small": "foundationTokens.unit[8]",
+    "medium": "foundationTokens.unit[16]"
+  },
+  "borders": {
+    "radius": "foundationTokens.border.radius[8]",
+    "width": "foundationTokens.border.width[1]"
+  },
+  "typography": {
+    "bodySize": "foundationTokens.font.size.body.md.fontSize",
+    "weight": "foundationTokens.font.weight[600]"
+  }
+}

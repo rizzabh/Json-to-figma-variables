@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="UTF-8" />
+    <title>Import JSON Variables</title>
+    <style>
+      html, body {
+        height: 100%;
+        margin: 0;
+        padding: 0;
+        background: #2C2C2C;
+        color: #FFFFFF;
+        font-family: 'Inter', sans-serif;
+      }
+      body {
+        min-height: 100vh;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        padding: 1rem;
+      }
+      .container {
+        background: #2C2C2C;
+        border-radius: 6px;
+        padding: 24px;
+        width: 100%;
+        max-width: 600px;
+        display: flex;
+        flex-direction: column;
+        align-items: stretch;
+      }
+      h2 {
+        margin-top: 0;
+        margin-bottom: 16px;
+        font-size: 14px;
+        font-weight: 600;
+        color: #FFFFFF;
+      }
+      .form-group {
+        margin-bottom: 16px;
+      }
+      .label {
+        font-size: 12px;
+        margin-bottom: 8px;
+        color: #B3B3B3;
+        font-weight: 500;
+        display: block;
+      }
+      select, .collection-input {
+        width: 100%;
+        padding: 8px 12px;
+        border-radius: 6px;
+        border: 1px solid #555;
+        background: #3C3C3C;
+        color: #FFFFFF;
+        font-size: 13px;
+        margin-bottom: 8px;
+        font-family: inherit;
+        transition: border 0.2s;
+        box-sizing: border-box;
+      }
+      select:focus, .collection-input:focus {
+        outline: none;
+        border: 1px solid #0D99FF;
+        background: #3C3C3C;
+      }
+      .code-snippet {
+        background: #1E1E1E;
+        border: 1px solid #555;
+        border-radius: 6px;
+        padding: 12px;
+        font-family: 'Menlo', 'Monaco', 'Courier New', monospace;
+        font-size: 13px;
+        color: #FFFFFF;
+        min-height: 200px;
+        max-height: 400px;
+        resize: vertical;
+        margin-bottom: 16px;
+        width: 100%;
+        box-sizing: border-box;
+        transition: border 0.2s;
+      }
+      .code-snippet:focus {
+        outline: none;
+        border: 1px solid #0D99FF;
+        background: #1E1E1E;
+      }
+      button {
+        background: #18A0FB;
+        color: #FFFFFF;
+        border: none;
+        border-radius: 8px;
+        padding: 12px 16px;
+        font-size: 14px;
+        font-weight: 300;
+        cursor: pointer;
+        margin-top: 8px;
+        transition: background 0.2s;
+      }
+      button:hover {
+        background: #40B5FB;
+      }
+      .error {
+        color: #FF5555;
+        margin-top: 10px;
+        font-size: 12px;
+        min-height: 20px;
+      }
+      .collection-input-group {
+        display: none;
+        flex-direction: column;
+        margin-bottom: 8px;
+        animation: fadeIn 0.3s;
+      }
+      .collection-input-group.visible {
+        display: flex;
+      }
+      .collection-input-label {
+        color: #B3B3B3;
+        font-size: 12px;
+        font-weight: 500;
+        margin-bottom: 4px;
+      }
+      
+      .collection-note {
+        color: #888;
+        font-size: 11px;
+        margin-bottom: 8px;
+        margin-top: 4px;
+      }
+      @keyframes fadeIn {
+        from { opacity: 0; transform: translateY(-5px); }
+        to { opacity: 1; transform: translateY(0); }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <h2>Import JSON as Figma Variables</h2>
+      <form id="json-form">
+        <div class="form-group">
+          <label class="label" for="collection-select">Variable Collection</label>
+          <select id="collection-select">
+            <option value="__new__">Create new collection...</option>
+          </select>
+         <div id="collection-input-group" class="collection-input-group">
+           <label class="collection-input-label" for="collection-name">New collection name</label>
+           <input id="collection-name" class="collection-input" type="text" placeholder="Enter new collection name..." />
+           <div class="collection-note">Please enter a name for your new variable collection.</div>
+         </div>
+        </div>
+        <div class="form-group">
+          <label class="label" for="json-input">JSON</label>
+          <textarea id="json-input" class="code-snippet" placeholder="Paste your JSON here:"></textarea>
+        </div>
+        <button type="submit">Import</button>
+      </form>
+      <div id="error" class="error"></div>
+    </div>
+    <script>
+      const form = document.getElementById('json-form');
+      const input = document.getElementById('json-input');
+      const errorDiv = document.getElementById('error');
+      const collectionSelect = document.getElementById('collection-select');
+      const collectionInputGroup = document.getElementById('collection-input-group');
+      const collectionNameInput = document.getElementById('collection-name');
+      let collections = [];
+
+      // Listen for collections from plugin
+      window.onmessage = (event) => {
+        const msg = event.data.pluginMessage;
+        if (msg && msg.type === 'collections') {
+          collections = msg.collections;
+          // Populate dropdown
+          for (const c of collections) {
+            const opt = document.createElement('option');
+            opt.value = c.id;
+            opt.textContent = c.name;
+            collectionSelect.appendChild(opt);
+          }
+        }
+      };
+
+      collectionSelect.onchange = () => {
+        if (collectionSelect.value === '__new__') {
+          collectionInputGroup.classList.add('visible');
+        } else {
+          collectionInputGroup.classList.remove('visible');
+        }
+      };
+      // Show by default if 'Create new collection...' is selected
+      if (collectionSelect.value === '__new__') {
+        collectionInputGroup.classList.add('visible');
+      }
+
+      form.onsubmit = (e) => {
+        e.preventDefault();
+        errorDiv.textContent = '';
+        let json = input.value.trim();
+        let collectionId = collectionSelect.value !== '__new__' ? collectionSelect.value : undefined;
+        let newCollectionName = collectionSelect.value === '__new__' ? collectionNameInput.value.trim() : undefined;
+        if (!json) {
+          errorDiv.textContent = 'Please enter JSON.';
+          return;
+        }
+        if (collectionSelect.value === '__new__' && !newCollectionName) {
+          errorDiv.textContent = 'Please enter a name for the new collection.';
+          return;
+        }
+        try {
+          JSON.parse(json);
+        } catch (err) {
+          errorDiv.textContent = 'Invalid JSON.';
+          return;
+        }
+        parent.postMessage({ pluginMessage: { type: 'import-json-variables', json, collectionId, newCollectionName } }, '*');
+      };
+    </script>
+  </body>
+</html>
